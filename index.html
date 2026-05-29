@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المسبحة الاكترونية</title>
+    <link rel="stylesheet" href="style/master.css">
+</head>
+<body>
+    <main>
+        <h1>المسبحة الاكترونية📿</h1>
+        <section class="list">
+            <select name="sp" id="listsp">
+                <option value="سبحان الله" selected>سبحان الله</option>
+                <option value="الحمد لله">الحمد لله</option>
+                <option value="لا إله إلا الله">لا إله إلا الله</option>
+                <option value="الله أكبر">الله أكبر</option>
+                <option value="لا حول ولا قوة إلا بالله">لا حول ولا قوة إلا بالله</option>
+            </select>
+        </section>
+        <section class="target">
+            <h2>حدد هدف لهذا الذكر 𖦏</h2>
+            <input type="text" placeholder="مثال:1,000" id="targ">
+        </section>
+
+        <section class="counter">
+            <h3>عداد التسبيح ⏱</h3>
+            <div class="coun">
+                <input type="text" value="0" readonly id="count">
+            </div>
+            <button onclick="counterNum()" class="tasbeh">تسبيح</button><br>
+            <button onclick="reset()" class="reset">اعاده الضبط</button>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

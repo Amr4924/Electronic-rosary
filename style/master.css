@@ -1,0 +1,75 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+body {
+    background-color: rgba(222, 216, 216, 0.508);
+
+}
+main {
+    text-align: center;
+    direction: rtl;
+}
+main h1 {
+    background-color: rgb(0, 128, 0);
+    color: white;
+    margin-bottom: 10px;
+}
+main .list #listsp {
+    padding: 15px;
+    margin: 10px 0 5px 0;
+    border-color: green;
+    border-radius: 20px;
+    background-color: #e9ecef;
+    font-weight: bold;
+    font-size: 15px;
+}
+main section {
+    text-align: center;
+    padding: 10px;
+    direction: rtl;
+}
+main .counter .coun {
+    margin-bottom: 10px;
+}
+main .counter .coun #count{
+    text-align: center;
+    border: 1px solid green;
+    background-color: #e9ecef;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 15px;
+}
+main .counter .tasbeh {
+    padding: 15px 60px;
+    font-size: 20px;
+    border: 1px solid green;
+    background-color: rgb(27, 183, 6);
+    color: white;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+main .counter .reset {
+    padding: 10px 20px;
+    margin-top: 20px;
+    font-size: 15px;
+    border: 1px solid green;
+    background-color: rgba(6, 183, 50, 0.691);
+    color: white;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+main .counter .tasbeh:hover{
+    transition: 0.3s;
+}
+main .target h2 {
+    margin: 10px 0;
+}
+main .target #targ {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid green;
+    background-color: #e9ecef6b;
+    border-radius: 20px;
+}
