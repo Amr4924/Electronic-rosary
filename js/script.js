@@ -23,3 +23,10 @@ function reset() {
     target.value=temp;
     list.value=tempSelect;
 }
+
+function toggleMode() {
+    let body=document.getElementById("page");
+    let isDark =body.classList.toggle("dark-Mode");
+
+    document.getElementById("click").textContent = isDark ? "☀️":"🌙";
+}

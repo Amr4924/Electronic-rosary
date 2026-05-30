@@ -4,6 +4,7 @@
 }
 body {
     background-color: rgba(222, 216, 216, 0.508);
+    transition: 0.3s;
 
 }
 main {
@@ -70,6 +71,21 @@ main .target #targ {
     padding: 10px;
     text-align: center;
     border: 1px solid green;
-    background-color: #e9ecef6b;
+    background-color: #e9ecef;
     border-radius: 20px;
+}
+main .dark {
+    text-align: right;
+}
+main .dark #click {
+    padding: 10px;
+    font-size: 12px;
+    background-color: #e9ecef;
+    border: 1px solid green;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+}
+.dark-Mode {
+    background-color: #121212;
+    color: white;
 }
