@@ -272,9 +272,9 @@ You are free to:
 
 ## 📞 Support & Contact
 
-- 💬 **Issues:** [Open an Issue](https://github.com/yourusername/sapaha/issues)
-- 📧 **Email:** contact@example.com
-- 🐦 **Twitter:** [@yourhandle](https://twitter.com)
+- 💬 **Issues:** [Open an Issue]([https://github.com/yourusername/sapaha/issues](https://github.com/Amr4924))
+- 📧 **Email:** amrsaad0016a@gmail.com
+
 
 ---
 
